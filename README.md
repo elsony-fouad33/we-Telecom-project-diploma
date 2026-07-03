@@ -1,9 +1,9 @@
 -Smart Residential Compound Management System
 
 This project is a Java-based management system designed to simulate daily operations inside a smart residential compound. The system supports three main user roles: Resident, Admin, and Technician. Each role has specific responsibilities and permissions to ensure efficient management of compound services, maintenance requests, complaints, and facility reservations.
-
+                      ////////////////////////////////////////////
 Classes Description
-User Class
+User Class:
 
 The User class is the parent (superclass) for all system users. It stores common user information shared across different user types.
 
@@ -16,8 +16,8 @@ Password
 ID
 
 This class provides the basic structure for Resident, Admin, and Technician classes.
-
-Resident Class
+////////////////////////////////////////////////////////////////////////////////////
+Resident Class :
 
 The Resident class represents people living in the compound and extends the User class.
 
@@ -45,8 +45,8 @@ Generate reports
 Monitor overall system activity
 
 The admin controls major system operations and ensures smooth management of the compound.
-
-Technician Class
+///////////////////////////////////////////////////////////
+Technician Class :
 
 The Technician class represents maintenance staff responsible for solving technical issues.
 
@@ -109,10 +109,10 @@ Pending
 In Progress
 Completed
 Closed
-Facility Class
+ /////////////////////////////////////////
+Facility Class:
 
 The Facility class represents shared facilities available inside the residential compound.
-
 Responsibilities:
 
 Store facility information
@@ -139,7 +139,8 @@ Availability is stored as a boolean value:
 
 true → Available
 false → Not Available
-Complaint Class
+/////////////////////////////////////////////////////////
+Complaint Class :
 
 The Complaint class represents complaints submitted by residents regarding services or issues inside the compound.
 
@@ -165,11 +166,10 @@ Resolved
 Closed
 
 The class also includes a method to print complaint details in a readable format.
-
-Booking Class
+///////////////////////////////////////////////////////////
+Booking Class :
 
 The Booking class manages facility reservations made by residents.
-
 Responsibilities:
 
 Store booking details
@@ -192,8 +192,8 @@ Cancelled
 Completed
 
 The class includes a method for printing booking details in a structured format.
-
-Main Class
+///////////////////////////////////////////////////////////////////
+Main Class:
 
 The Main class is the entry point of the application.
 
