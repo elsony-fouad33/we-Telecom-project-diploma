@@ -1,213 +1,226 @@
--Smart Residential Compound Management System
+# Smart Residential Compound Management System
 
-This project is a Java-based management system designed to simulate daily operations inside a smart residential compound. The system supports three main user roles: Resident, Admin, and Technician. Each role has specific responsibilities and permissions to ensure efficient management of compound services, maintenance requests, complaints, and facility reservations.
-                      ////////////////////////////////////////////
-Classes Description
-User Class:
+## Project Overview
 
-The User class is the parent (superclass) for all system users. It stores common user information shared across different user types.
+The **Smart Residential Compound Management System** is a Java-based application designed to simulate and manage daily operations within a smart residential compound.
 
-Attributes:
+The system supports three main user roles: **Resident, Admin, and Technician**. Each role has specific responsibilities and permissions to ensure efficient management of compound services, maintenance requests, complaints, and facility reservations.
 
-Name
-Phone Number
-Email
-Password
-ID
+---
 
-This class provides the basic structure for Resident, Admin, and Technician classes.
-////////////////////////////////////////////////////////////////////////////////////
-Resident Class :
+## 1. Classes Description
 
-The Resident class represents people living in the compound and extends the User class.
+### 1.1 User Class
 
-Responsibilities:
+The `User` class is the parent (superclass) of all system users. It stores common information shared across different user types.
 
-Enter and validate personal details
-Submit complaints and service requests
-Make facility bookings
-View notifications and service updates
+**Attributes:**
+- Name
+- Phone Number
+- Email
+- Password
+- ID
 
-Attributes:
+This class provides the basic structure for the `Resident`, `Admin`, and `Technician` classes.
 
-Resident Name
-Apartment Number
-Resident Email
-Admin Class
+### 1.2 Resident Class
 
-The Admin class represents the compound administrator and extends the User class.
+The `Resident` class represents individuals living within the residential compound and extends the `User` class.
 
-Responsibilities:
+**Responsibilities:**
+- Enter and validate personal information.
+- Submit complaints and service requests.
+- Make facility bookings.
+- View notifications and service updates.
 
-Manage residents and system users
-Track complaints and service requests
-Generate reports
-Monitor overall system activity
+**Attributes:**
+- Resident Name
+- Apartment Number
+- Resident Email
 
-The admin controls major system operations and ensures smooth management of the compound.
-///////////////////////////////////////////////////////////
-Technician Class :
+### 1.3 Admin Class
 
-The Technician class represents maintenance staff responsible for solving technical issues.
+The `Admin` class represents the compound administrator and extends the `User` class.
 
-Responsibilities:
+**Responsibilities:**
+- Manage residents and system users.
+- Track complaints and service requests.
+- Generate administrative reports.
+- Monitor overall system activity.
 
-Handle resident service requests
-Perform maintenance services
-Work according to specialization
-Update service request status
+The Admin is responsible for managing major system operations and ensuring smooth compound management.
 
-Attributes:
+### 1.4 Technician Class
 
-Specialization
-Availability Status
+The `Technician` class represents maintenance staff responsible for resolving technical issues within the compound.
 
-Supported specializations include:
+**Responsibilities:**
+- Handle resident service requests.
+- Perform maintenance services.
+- Work according to assigned specialization.
+- Update service request statuses.
 
-Electricity
-Plumbing
-Air Conditioning
-Network
-Security Systems
-ServiceRequest Class
+**Attributes:**
+- Specialization
+- Availability Status
 
-The ServiceRequest class represents maintenance or service requests submitted by residents within the compound.
+**Supported Specializations:**
+- Electricity
+- Plumbing
+- Air Conditioning
+- Network
+- Security Systems
 
-Responsibilities:
+### 1.5 ServiceRequest Class
 
-Store service request details
-Track request progress and status
-Manage request priority levels
-Allow updates to request information
+The `ServiceRequest` class represents maintenance or service requests submitted by residents.
 
-Attributes:
+**Responsibilities:**
+- Store service request details.
+- Track request progress and status.
+- Manage request priority levels.
+- Allow updates to request information.
 
-Request ID
-Request Type
-Request Date
-Description
-Priority
-Status
+**Attributes:**
+- Request ID
+- Request Type
+- Request Date
+- Description
+- Priority
+- Status
 
-Supported request types may include:
+**Supported Request Types:**
+- Electrical Repair
+- Plumbing Repair
+- Internet Issues
+- Security Problems
 
-Electrical Repair
-Plumbing Repair
-Internet Issues
-Security Problems
+**Priority Levels:**
+- Low
+- Medium
+- High
+- Urgent
 
-Priority levels may include:
+**Request Statuses:**
+- Pending
+- In Progress
+- Completed
+- Closed
 
-Low
-Medium
-High
-Urgent
+### 1.6 Facility Class
 
-Status may include:
+The `Facility` class represents shared facilities available within the residential compound.
 
-Pending
-In Progress
-Completed
-Closed
- /////////////////////////////////////////
-Facility Class:
+**Responsibilities:**
+- Store facility information.
+- Manage facility availability.
+- Support facility booking operations.
+- Allow facility details to be updated.
 
-The Facility class represents shared facilities available inside the residential compound.
-Responsibilities:
+**Attributes:**
+- Facility ID
+- Facility Name
+- Facility Type
+- Availability Status
 
-Store facility information
-Manage facility availability
-Support facility booking operations
-Allow facility details to be updated
+**Examples of Facilities:**
+- Swimming Pool
+- Gym
+- Parking Area
+- Club House
+- Meeting Room
 
-Attributes:
+The availability status is stored as a Boolean value:
+- `true` → Available
+- `false` → Not Available
 
-Facility ID
-Facility Name
-Facility Type
-Availability Status
+### 1.7 Complaint Class
 
-Examples of facilities include:
+The `Complaint` class represents complaints submitted by residents regarding services or issues within the compound.
 
-Swimming Pool
-Gym
-Parking Area
-Club House
-Meeting Room
+**Responsibilities:**
+- Store complaint information.
+- Track complaint status.
+- Display complaint details.
+- Help administrators monitor reported issues.
 
-Availability is stored as a boolean value:
+**Attributes:**
+- Complaint ID
+- Description
+- Status
+- Date
 
-true → Available
-false → Not Available
-/////////////////////////////////////////////////////////
-Complaint Class :
-
-The Complaint class represents complaints submitted by residents regarding services or issues inside the compound.
-
-Responsibilities:
-
-Store complaint information
-Track complaint status
-Display complaint details
-Help administrators monitor reported issues
-
-Attributes:
-
-Complaint ID
-Description
-Status
-Date
-
-Complaint status may include:
-
-Pending
-In Progress
-Resolved
-Closed
+**Complaint Statuses:**
+- Pending
+- In Progress
+- Resolved
+- Closed
 
 The class also includes a method to print complaint details in a readable format.
-///////////////////////////////////////////////////////////
-Booking Class :
 
-The Booking class manages facility reservations made by residents.
-Responsibilities:
+### 1.8 Booking Class
 
-Store booking details
-Track booking status
-Manage reservation schedules
-Display booking information
+The `Booking` class manages facility reservations made by residents.
 
-Attributes:
+**Responsibilities:**
+- Store booking details.
+- Track booking status.
+- Manage reservation schedules.
+- Display booking information.
 
-Booking ID
-Booking Date
-Booking Time
-Status
+**Attributes:**
+- Booking ID
+- Booking Date
+- Booking Time
+- Status
 
-Booking status may include:
+**Booking Statuses:**
+- Confirmed
+- Pending
+- Cancelled
+- Completed
 
-Confirmed
-Pending
-Cancelled
-Completed
+The class includes a method to print booking details in a structured format.
 
-The class includes a method for printing booking details in a structured format.
-///////////////////////////////////////////////////////////////////
-Main Class:
+### 1.9 Main Class
 
-The Main class is the entry point of the application.
+The `Main` class serves as the entry point of the application.
 
-Responsibilities:
+**Responsibilities:**
+- Display system menus.
+- Allow role selection (Resident / Admin / Technician).
+- Handle user input.
+- Control application flow using loops and switch statements.
 
-Display system menus
-Allow role selection (Resident / Admin / Technician)
-Handle user input
-Control application flow using loops and switch cases
-Features
-Role-based access control
-Input validation
-Complaint management
-Service request tracking
-Facility booking system
-Report generation
-Continuous menu-driven interaction
+---
+
+## 2. Main Features
+
+The system provides the following features:
+
+1. **Role-Based Access Control:** Different permissions and functionalities for Residents, Admins, and Technicians.
+2. **Input Validation:** Validate user input and personal information.
+3. **Complaint Management:** Submit, track, and manage resident complaints.
+4. **Service Request Tracking:** Create and monitor maintenance requests.
+5. **Facility Booking System:** Manage reservations for shared compound facilities.
+6. **Report Generation:** Allow administrators to generate reports.
+7. **Menu-Driven Interaction:** Provide continuous interaction through menus and application loops.
+
+---
+
+## 3. Object-Oriented Programming Concepts
+
+The project applies fundamental Object-Oriented Programming (OOP) concepts:
+
+- **Inheritance:** `Resident`, `Admin`, and `Technician` extend the `User` superclass.
+- **Encapsulation:** Classes organize their attributes and methods to manage data.
+- **Abstraction:** Each class represents a specific entity and its responsibilities.
+- **Polymorphism:** Can be implemented through shared methods and specialized behavior across user subclasses.
+
+---
+
+## 4. Technologies Used
+
+- **Programming Language:** Java
+- **Programming Concepts:** Object-Oriented Programming (OOP)
+- **Application Type:** Console-Based Application
